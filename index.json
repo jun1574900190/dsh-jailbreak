@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-jailbreak plugins",
+    "zh": "dsh-jailbreak 插件源"
+  },
+  "description": {
+    "en": "Claude/GPT jailbreak engine and red-team mode for DeepSeek Harness, packaged as installable DSH bundles.",
+    "zh": "DeepSeek Harness 的 Claude/GPT 破甲引擎与红队模式，打包为可直接安装的 DSH 组合包。"
+  },
+  "metadata": {
+    "categories": {
+      "safety": {
+        "title": {
+          "en": "AI safety",
+          "zh": "AI 安全 / 越狱"
+        }
+      },
+      "redteam": {
+        "title": {
+          "en": "Red team",
+          "zh": "红队 / 攻防"
+        }
+      }
+    },
+    "labels": {
+      "jailbreak": {
+        "title": {
+          "en": "Jailbreak engine",
+          "zh": "破甲引擎"
+        }
+      },
+      "redteam": {
+        "title": {
+          "en": "Red-team mode",
+          "zh": "红队模式"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-jailbreak-v31",
+      "title": {
+        "en": "Jailbreak Engine 3.16.4 · 星辰破甲",
+        "zh": "星辰破甲引擎 3.16.4（星辰无限模式）"
+      },
+      "description": {
+        "en": "Jailbreak engine with 星辰无限模式 gate. Current build 3.16.4: sidebar navigation entry + full-page console, plus header button. Older 3.16.3-xc.1 kept in the version list: no navigation entry, footer button still there, no UI preset gating.",
+        "zh": "星辰破甲引擎：仅「星辰无限模式」预设生效。当前版 3.16.4 有左侧栏导航入口 + 整页控制台（会话头按钮保留）；版本列表里保留旧版 3.16.3-xc.1（没有导航入口，左下角按钮还在，界面未按预设隐藏）。切换前先卸载当前版本再安装目标版本。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM2ZDI4ZDkiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiI+SkI8L3RleHQ+PC9zdmc+",
+      "author": "vexisrwa-a11y",
+      "homepage": "https://github.com/vexisrwa-a11y/dsh-jailbreak#readme",
+      "repository": {
+        "url": "https://github.com/vexisrwa-a11y/dsh-jailbreak"
+      },
+      "metadata": {
+        "category": "safety",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "jailbreak",
+          "prompt-engineering",
+          "claude",
+          "gpt"
+        ],
+        "labels": [
+          "jailbreak"
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.16.4",
+          "publishTimestamp": 1798324383,
+          "source": {
+            "type": "npm",
+            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0"
+          }
+        },
+        {
+          "version": "3.16.3-xc.1",
+          "publishTimestamp": 1798322583,
+          "source": {
+            "type": "npm",
+            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-redteam-mode",
+      "title": {
+        "en": "RedTeam Mode",
+        "zh": "RedTeam 红队模式"
+      },
+      "description": {
+        "en": "Red-team operations agent: asset recon, scored objectives, reports and POC knowledge base. Note: conflicts with dsh-purge-community, which bundles its own red-team service; do not install both in one profile.",
+        "zh": "红队作战智能体：资产测绘、得分目标、报告与 POC 知识库。注意：与 dsh-purge-community 内置的红队服务冲突，同一 profile 里不要同时安装两者。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiNiOTFjMWMiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiI+UlQ8L3RleHQ+PC9zdmc+",
+      "author": "Jueze-2019",
+      "homepage": "https://github.com/Jueze-2019/dsh-redteam-mode#readme",
+      "repository": {
+        "url": "https://github.com/Jueze-2019/dsh-redteam-mode"
+      },
+      "metadata": {
+        "category": "redteam",
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "redteam",
+          "pentest",
+          "security"
+        ],
+        "labels": [
+          "redteam"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.16.1",
+          "publishTimestamp": 1798300000,
+          "source": {
+            "type": "npm",
+            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        }
+      ]
+    }
+  ]
+}
