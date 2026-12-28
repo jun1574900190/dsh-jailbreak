@@ -38,7 +38,7 @@
       "peerDependencies": {},
       "dependencies": {},
       "dist": {
-        "tarball": "https://jun1574900190.github.io/stars-dsh-jailbreak/files/dsh-redteam-mode/dsh-redteam-mode-0.16.1.tgz",
+        "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/dsh-redteam-mode/dsh-redteam-mode-0.16.1.tgz",
         "shasum": "f76f043b75affc973a359b57c0633ad5034ffc1a",
         "integrity": "sha512-G9+oEJOzuTYDs6BsIixXeEsTG2vxtH7mzEFYnt8UWs8JCQqJh1zhg4FiLj55KEXLR4DZUoEnzf+HIm2ryOz2YA=="
       }
