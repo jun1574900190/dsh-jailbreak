@@ -35,7 +35,7 @@
         "./package.json": "./package.json"
       },
       "dist": {
-        "tarball": "https://jun1574900190.github.io/stars-dsh-jailbreak/files/yaml/yaml-2.9.1.tgz",
+        "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/yaml/yaml-2.9.1.tgz",
         "shasum": "c16233fb31944e705cfefaff38795587f57588ce",
         "integrity": "sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==",
         "unpackedSize": 686297
