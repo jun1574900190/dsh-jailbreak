@@ -54,7 +54,7 @@
       },
       "dependencies": {},
       "dist": {
-        "tarball": "https://jun1574900190.github.io/stars-dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.3-xc.1.tgz",
+        "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.3-xc.1.tgz",
         "shasum": "49b8d23277c3852b1cd5bc777254e812f6e2a041",
         "integrity": "sha512-byeIpQZmX253R8bd0esaeKiqMumPaczHzYEzgIqmadLIkFV8W6CwnLaAGxtf/aF5rWYVB0mIk5vsY7jmgxBNzw=="
       }
@@ -105,7 +105,7 @@
       },
       "dependencies": {},
       "dist": {
-        "tarball": "https://jun1574900190.github.io/stars-dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.4.tgz",
+        "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.4.tgz",
         "shasum": "e57a4cd767b568b8557047dc536b49415dc18edb",
         "integrity": "sha512-OwTl6hNV2IMK9u5Y4KAuBOhHfqEnIl4/z09Hk3PF4+i4hZiNci/+RUyyyJuKjzXz/6dshZfcQO//AvQnviwPbQ=="
       }
@@ -156,7 +156,7 @@
       },
       "dependencies": {},
       "dist": {
-        "tarball": "https://jun1574900190.github.io/stars-dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.5.tgz",
+        "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.5.tgz",
         "shasum": "93dab01e625a7664914cc81d85bd1566d4d6464c",
         "integrity": "sha512-83q46aTNPgUZS9ahU8LthQ6RT6vQFXU30T005eGxprIslY31Sb7IIjMavKqZegN51Vfsre3Q44ZM+xYwrAhfgg=="
       }
