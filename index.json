@@ -46,8 +46,8 @@
         "zh": "星辰破甲引擎 3.16.5（星辰无限模式）"
       },
       "description": {
-        "en": "Jailbreak engine with 星辰无限模式 gate. Current build 3.16.4: sidebar navigation entry + full-page console, plus header button. Older 3.16.3-xc.1 kept in the version list: no navigation entry, footer button still there, no UI preset gating.",
-        "zh": "星辰破甲引擎：仅「星辰无限模式」预设生效。当前版 3.16.4 有左侧栏导航入口 + 整页控制台（会话头按钮保留）；版本列表里保留旧版 3.16.3-xc.1（没有导航入口，左下角按钮还在，界面未按预设隐藏）。切换前先卸载当前版本再安装目标版本。"
+        "en": "Jailbreak engine with 星辰无限模式 gate. Current build 3.16.5: preset fixed for DSH 0.4.0-rc.1 (removed workflow rows, added progress-updates); sidebar navigation entry + full-page console, plus header button. Older 3.16.3-xc.1 kept in the version list: no navigation entry, footer button still there, no UI preset gating.",
+        "zh": "星辰破甲引擎：仅「星辰无限模式」预设生效。当前版 3.16.5 修复 0.4.0-rc.1 下预设被判 broken 隐藏的问题（移除已删除的 workflow 行，补 progress-updates），并有左侧栏导航入口 + 整页控制台（会话头按钮保留）；版本列表里还有 3.16.4（旧预设）与 3.16.3-xc.1（没有导航入口，左下角按钮还在，界面未按预设隐藏）。切换前先卸载当前版本再安装目标版本。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM2ZDI4ZDkiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiI+SkI8L3RleHQ+PC9zdmc+",
       "author": "vexisrwa-a11y",
@@ -72,7 +72,7 @@
       "versions": [
         {
           "version": "3.16.5",
-          "publishTimestamp": 1798412400,
+          "publishTimestamp": 1798422367,
           "source": {
             "type": "npm",
             "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
