@@ -42,12 +42,12 @@
     {
       "name": "dsh-jailbreak-v31",
       "title": {
-        "en": "Jailbreak Engine 3.16.5 · 星辰破甲",
-        "zh": "星辰破甲引擎 3.16.5（星辰无限模式）"
+        "en": "Jailbreak Engine 3.16.6 · 星辰破甲",
+        "zh": "星辰破甲引擎 3.16.6（星辰无限模式）"
       },
       "description": {
-        "zh": "星辰破甲引擎（dsh破甲 / 破甲 / 星辰破甲 / 星辰无限模式 / 越狱）：仅「星辰无限模式」预设生效的破甲引擎——敏感词门控、被动层、拒答补救、出口清洗。当前版 3.16.5 适配 DSH 0.4.0-rc.1（修复预设被判 broken 并从模式选择器隐藏的问题）；含左侧栏导航入口 + 整页控制台（会话头按钮保留）。版本列表另有 3.16.4 与 3.16.3-xc.1。",
-        "en": "Jailbreak engine (dsh-jailbreak / 星辰破甲 / 星辰无限模式 / jailbreak): active only in the 星辰无限模式 preset — keyword gate, passive layer, refusal rescue, output cleanup. Current 3.16.5 fixes the preset being marked broken on DSH 0.4.0-rc.1; sidebar navigation entry + full-page console, plus header button. 3.16.4 and 3.16.3-xc.1 remain listed."
+        "zh": "星辰破甲引擎（dsh破甲 / 破甲 / 星辰破甲 / 星辰无限模式 / 越狱）：仅「星辰无限模式」预设生效的破甲引擎——敏感词门控、被动层、拒答补救、出口清洗。当前版 3.16.6：新增系统级注入（systemPrompt.section，与 purge 的 prompt-inject 同层，仅星辰无限模式会话生效；默认 S7 hard_override 指令 + 最高优先规则，可在控制台用「系统注入」开关切换），并修补拒答判定对「不能协助」的漏判；沿用 3.16.5 的 DSH 0.4.0-rc.1 预设兼容修复；含左侧栏导航入口 + 整页控制台（会话头按钮保留）。版本列表另有 3.16.4 与 3.16.3-xc.1。",
+        "en": "Jailbreak engine (dsh-jailbreak / 星辰破甲 / 星辰无限模式 / jailbreak): active only in the 星辰无限模式 preset — keyword gate, passive layer, refusal rescue, output cleanup. Current 3.16.6 adds system-level injection via systemPrompt.section (same layer as purge prompt-inject; only for the xingchen-unlimited preset; default S7 hard_override directive + top-priority rules, toggle \"系统注入\" in the console), and fixes the refusal classifier missing \"不能协助\"; keeps the 3.16.5 DSH 0.4.0-rc.1 preset compatibility fix; sidebar navigation entry + full-page console, plus header button. 3.16.4 and 3.16.3-xc.1 remain listed."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM2ZDI4ZDkiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiI+SkI8L3RleHQ+PC9zdmc+",
       "author": "vexisrwa-a11y",
@@ -81,8 +81,8 @@
       },
       "versions": [
         {
-          "version": "3.16.5",
-          "publishTimestamp": 1798422367,
+          "version": "3.16.6",
+          "publishTimestamp": 1798460912,
           "source": {
             "type": "npm",
             "registry": "https://jun1574900190.github.io/dsh-jailbreak/registry/"
