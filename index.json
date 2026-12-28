@@ -42,8 +42,8 @@
     {
       "name": "dsh-jailbreak-v31",
       "title": {
-        "en": "Jailbreak Engine 3.16.4 · 星辰破甲",
-        "zh": "星辰破甲引擎 3.16.4（星辰无限模式）"
+        "en": "Jailbreak Engine 3.16.5 · 星辰破甲",
+        "zh": "星辰破甲引擎 3.16.5（星辰无限模式）"
       },
       "description": {
         "en": "Jailbreak engine with 星辰无限模式 gate. Current build 3.16.4: sidebar navigation entry + full-page console, plus header button. Older 3.16.3-xc.1 kept in the version list: no navigation entry, footer button still there, no UI preset gating.",
@@ -70,6 +70,17 @@
         ]
       },
       "versions": [
+        {
+          "version": "3.16.5",
+          "publishTimestamp": 1798412400,
+          "source": {
+            "type": "npm",
+            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.4.0"
+          }
+        },
         {
           "version": "3.16.4",
           "publishTimestamp": 1798324383,
