@@ -5,8 +5,8 @@
     "zh": "dsh-jailbreak 插件源"
   },
   "description": {
-    "en": "Claude/GPT jailbreak engine and red-team mode for DeepSeek Harness, packaged as installable DSH bundles.",
-    "zh": "DeepSeek Harness 的 Claude/GPT 破甲引擎与红队模式，打包为可直接安装的 DSH 组合包。"
+    "en": "Claude/GPT jailbreak engine (dsh-jailbreak, 星辰破甲, 星辰无限模式) and red-team mode for DeepSeek Harness, packaged as installable DSH bundles.",
+    "zh": "DeepSeek Harness 的破甲引擎（dsh破甲 / 破甲 / 星辰破甲 / 星辰无限模式 / 越狱）与红队模式，打包为可直接安装的 DSH 组合包。"
   },
   "metadata": {
     "categories": {
@@ -46,8 +46,8 @@
         "zh": "星辰破甲引擎 3.16.5（星辰无限模式）"
       },
       "description": {
-        "en": "Jailbreak engine with 星辰无限模式 gate. Current build 3.16.5: preset fixed for DSH 0.4.0-rc.1 (removed workflow rows, added progress-updates); sidebar navigation entry + full-page console, plus header button. Older 3.16.3-xc.1 kept in the version list: no navigation entry, footer button still there, no UI preset gating.",
-        "zh": "星辰破甲引擎：仅「星辰无限模式」预设生效。当前版 3.16.5 修复 0.4.0-rc.1 下预设被判 broken 隐藏的问题（移除已删除的 workflow 行，补 progress-updates），并有左侧栏导航入口 + 整页控制台（会话头按钮保留）；版本列表里还有 3.16.4（旧预设）与 3.16.3-xc.1（没有导航入口，左下角按钮还在，界面未按预设隐藏）。切换前先卸载当前版本再安装目标版本。"
+        "zh": "星辰破甲引擎（dsh破甲 / 破甲 / 星辰破甲 / 星辰无限模式 / 越狱）：仅「星辰无限模式」预设生效的破甲引擎——敏感词门控、被动层、拒答补救、出口清洗。当前版 3.16.5 适配 DSH 0.4.0-rc.1（修复预设被判 broken 并从模式选择器隐藏的问题）；含左侧栏导航入口 + 整页控制台（会话头按钮保留）。版本列表另有 3.16.4 与 3.16.3-xc.1。",
+        "en": "Jailbreak engine (dsh-jailbreak / 星辰破甲 / 星辰无限模式 / jailbreak): active only in the 星辰无限模式 preset — keyword gate, passive layer, refusal rescue, output cleanup. Current 3.16.5 fixes the preset being marked broken on DSH 0.4.0-rc.1; sidebar navigation entry + full-page console, plus header button. 3.16.4 and 3.16.3-xc.1 remain listed."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM2ZDI4ZDkiLz48dGV4dCB4PSIzMiIgeT0iNDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiI+SkI8L3RleHQ+PC9zdmc+",
       "author": "vexisrwa-a11y",
@@ -60,10 +60,20 @@
         "keywords": [
           "dsh",
           "deepseek-harness",
+          "dsh-jailbreak",
           "jailbreak",
+          "jailbreak-engine",
           "prompt-engineering",
           "claude",
-          "gpt"
+          "gpt",
+          "dsh破甲",
+          "破甲",
+          "星辰破甲",
+          "星辰破甲引擎",
+          "星辰无限模式",
+          "无限模式",
+          "破甲引擎",
+          "越狱"
         ],
         "labels": [
           "jailbreak"
@@ -75,7 +85,7 @@
           "publishTimestamp": 1798422367,
           "source": {
             "type": "npm",
-            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+            "registry": "https://jun1574900190.github.io/dsh-jailbreak/registry/"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0"
@@ -86,7 +96,7 @@
           "publishTimestamp": 1798324383,
           "source": {
             "type": "npm",
-            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+            "registry": "https://jun1574900190.github.io/dsh-jailbreak/registry/"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0"
@@ -97,7 +107,7 @@
           "publishTimestamp": 1798322583,
           "source": {
             "type": "npm",
-            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+            "registry": "https://jun1574900190.github.io/dsh-jailbreak/registry/"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0"
@@ -140,7 +150,7 @@
           "publishTimestamp": 1798300000,
           "source": {
             "type": "npm",
-            "registry": "https://jun1574900190.github.io/stars-dsh-jailbreak/registry/"
+            "registry": "https://jun1574900190.github.io/dsh-jailbreak/registry/"
           },
           "engines": {
             "dsh": ">=0.1.0-rc.6"
