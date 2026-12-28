@@ -2,9 +2,10 @@
   "_id": "dsh-jailbreak-v31",
   "name": "dsh-jailbreak-v31",
   "dist-tags": {
-    "latest": "3.16.6"
+    "latest": "3.16.7"
   },
   "time": {
+    "3.16.7": "2026-12-28T14:39:08.000Z",
     "3.16.6": "2026-12-28T12:28:32.000Z",
     "3.16.5": "2026-12-28T01:46:07.000Z",
     "3.16.4": "2026-12-26T22:33:03.000Z",
@@ -211,6 +212,57 @@
         "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.6.tgz",
         "shasum": "b99870a1fcf46d937b0ed58f657b700e9211369a",
         "integrity": "sha512-4o/BQYeIxEDNd5qt1EhEC5ir2NChUAtPKGl3iTEr3H2vFtGDILec99S8sRKkFpzGiTEueb4q6ahISN7N/MDTbg=="
+      }
+    },
+    "3.16.7": {
+      "name": "dsh-jailbreak-v31",
+      "version": "3.16.7",
+      "description": "Claude 破甲 + GPT 破甲引擎 v3.16.7：系统级注入复用 purge 注入全文（prompt-inject.md）+ 合规路径式软拒答识别 + 敏感词门控（未命中请求原样透传，命中才贴被动层 / 拒答后补救）+ 同路由补救链 + 出口清洗；含 jb_* 工具、Web 端插件卡片与常驻监控控制台，兼容 DSH 0.2.2 / 0.3.0",
+      "license": "MIT",
+      "type": "module",
+      "main": "lib/index.js",
+      "exports": {
+        ".": "./lib/index.js",
+        "./client": "./lib/client.js",
+        "./engine": "./lib/engine.js",
+        "./decode": "./lib/decode.js",
+        "./package.json": "./package.json",
+        "./locale/*": "./locale/*",
+        "./icon": "./icon.svg"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": [
+            "./cordis.patch.yml",
+            "./presets/xingchen-unlimited.patch.yml"
+          ],
+          "displayName": "Jailbreak Engine v3.16",
+          "description": "Claude 破甲 + GPT 破甲：敏感词门控 + 被动层注入 + 拒答判定 + 同路由补救 + 出口清洗",
+          "category": "enhancement"
+        },
+        "client": {
+          "inject": [
+            "@deepseek-ai/dsh-client-locale",
+            "@deepseek-ai/dsh-client-ui-plugin-manager",
+            "@deepseek-ai/dsh-client-ui-settings"
+          ],
+          "platform": "web"
+        }
+      },
+      "engines": {
+        "dsh": ">=0.2.2-rc.1 <0.4.0"
+      },
+      "peerDependencies": {
+        "@deepseek-ai/cordis": ">=4.1.0 <5",
+        "@deepseek-ai/dsh-llm": ">=0.2.2-rc.1 <0.4.0",
+        "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1 <0.4.0",
+        "@deepseek-ai/schemastery": ">=3.19.0 <4"
+      },
+      "dependencies": {},
+      "dist": {
+        "tarball": "https://jun1574900190.github.io/dsh-jailbreak/files/dsh-jailbreak-v31/dsh-jailbreak-v31-3.16.7.tgz",
+        "shasum": "df2487f6b1461eae326bdfdb610cd740e32fb771",
+        "integrity": "sha512-w5QbBwyWUGN16MSxxlrti2mO6G791X+2b0rRi2DvnjRr3zC3JPc4Jog0wEt93EAizFBClEFE721q5OkB1bSGhQ=="
       }
     }
   }
